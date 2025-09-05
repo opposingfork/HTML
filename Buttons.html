@@ -1,0 +1,16 @@
+<!DOCTYPE HTML>
+
+<html>
+<head>
+	<title>Buttons Example</title>
+</head>
+<body>
+<a href="https://youtube.com/c/OpposingFork"><button disabled>tap here - hyperlink</button></a> <!--"disabled" is a boolean-->
+<button onclick="doSomething()">tap here - script</button>
+<p id="test">Hello World</p>
+<script>
+function doSomething(){
+	 document.getElementByID("test").innerHTML = "Goodbye";
+}
+</script>
+</html>
